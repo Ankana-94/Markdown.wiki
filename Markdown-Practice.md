@@ -2,8 +2,12 @@
 
 ## How to insert table 
 
-| Student ID | Student Name | Batch No |
---- | --- | --- |
-| 001 | Avijit | 67 |
+| Student ID | Student Name |
+--- | --- | 
+| 001 | Avijit | 
 
 ## How to Upload Image
+
+![Painting](https://github.com/Ankana-94/Markdown/blob/main/Untitled.png)
+
+## 
